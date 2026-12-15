@@ -2,6 +2,11 @@
 
 All the changes in Wynnbinds.
 
+## Release 3.2.0
+
+- Move to MC 26.4
+- Update dependencies versions
+
 ## Release 3.1.0
 
 - Improve update checker
@@ -42,7 +47,7 @@ All the changes in Wynnbinds.
 Warning! This update will likely break your current settings. It is recommended you check and redo your settings.
 
 - Ability to capture any key
-- Ability to edit current binds 
+- Ability to edit current binds
 - Clean up config screen for default binds
 - Fully independent detection
 - Remove Wynntils as dependency
