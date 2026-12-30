@@ -2,6 +2,11 @@
 
 All the changes in Wynnbinds.
 
+## Release 3.3.0
+
+- Move to MC 26.4.1
+- Update dependencies versions
+
 ## Release 3.2.0
 
 - Move to MC 26.4
